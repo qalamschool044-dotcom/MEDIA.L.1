@@ -318,3 +318,89 @@
 .zol33 {
     background: #69b99d;
 }
+
+
+.zol36 {
+    width: 100%;
+    background: #fafafa;
+    padding: 100px 20px;
+}
+
+.zol37 {
+    max-width: 916px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.zol38 {
+    width: 350px;
+}
+
+.zol38 h2 {
+    font-size: 30px;
+    color: #102820;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.zol38 p {
+    font-size: 15px;
+    color: #888;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.zol39 {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.zol40,
+.zol41,
+.zol42 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.zol40 img,
+.zol41 img,
+.zol42 img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.zol40 p,
+.zol41 p,
+.zol42 p {
+    font-size: 14px;
+    color: #888;
+    margin: 0;
+}
+
+.zol43 {
+    width: 195px;
+    height: 42px;
+    background: #69b99d;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.zol43 img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
