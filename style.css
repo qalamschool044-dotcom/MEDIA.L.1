@@ -155,3 +155,79 @@
     margin-bottom: 20px;
 }
 
+
+
+.zol18 {
+    width: 100%;
+    background: #fafafa;
+    padding: 100px 20px 130px;
+    border-top: 1px solid #c8f3e7;
+    border-bottom: 1px solid #c8f3e7;
+}
+
+.zol19 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.zol20 {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.zol20 h1 {
+    font-size: 32px;
+    color: #18352e;
+    margin-bottom: 15px;
+}
+
+.zol20 p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #263b36;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.zol20 span {
+    color: #69b99d;
+    font-weight: bold;
+}
+
+.zol21 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.zol22, .zol23, .zol24 {
+    width: 33.33%;
+    min-height: 290px;
+    background: white;
+    text-align: center;
+    padding: 45px 30px;
+    border-bottom: 4px solid #69b99d;
+    box-shadow: 0 2px 15px #00000010;
+}
+
+.zol22 img, .zol23 img, .zol24 img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.zol22 h2, .zol23 h2, .zol24 h2 {
+    font-size: 21px;
+    color: #18352e;
+    margin-bottom: 15px;
+}
+
+.zol22 p, .zol23 p, .zol24 p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #888888;
+}
+
