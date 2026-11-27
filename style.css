@@ -98,3 +98,60 @@
     left: 0;
     top: 0;
 }
+
+.zol13 {
+    width: 100%;
+    padding: 130px 20px;
+    background: white;
+}
+
+.zol14 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.zol15 {
+    width: 45%;
+    height: 340px;
+    position: relative;
+}
+
+.zol16 {
+    width: 65%;
+    height: 28px;
+    background: #c8f3e7;
+    position: absolute;
+    top: -28px;
+    left: 0;
+}
+
+.zol15 img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    position: relative;
+    border-radius: 3px;
+}
+
+.zol17 {
+    width: 55%;
+}
+
+.zol17 h1 {
+    font-size: 32px;
+    color: #18352e;
+    margin-bottom: 15px;
+}
+
+.zol17 p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #888888;
+    margin-bottom: 20px;
+}
+
