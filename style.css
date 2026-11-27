@@ -1,0 +1,44 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.zol {
+    width: 100%;
+    height: 65px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    border-top: 2px solid #eeeeee;
+}
+
+.zol1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #183c35;
+}
+
+.zol1 span {
+    color: #5fc5a5;
+}
+
+.zol2 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.zol3 {
+    color: #48b995;
+    font-size: 13px;
+}
+
+.zol4, .zol5, .zol6, .zol7 {
+    font-size: 13px;
+    color: #263b36;
+    cursor: pointer;
+}
